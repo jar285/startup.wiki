@@ -28,7 +28,7 @@ This wiki serves as a **comprehensive resource** for developers, contributors, a
    - Issue Tracking & Feature Requests
    - Pull Request Guidelines
 
-5. **[Tech Roadmap](#https://github.com/jar285/startup/wiki/Tech-Road-Map)**
+5. **[Tech Roadmap](https://github.com/jar285/startup/wiki/Tech-Road-Map)**
 ---
 
 
